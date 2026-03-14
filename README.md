@@ -33,3 +33,16 @@ Deletes a user
 
 ## Author
 Heema Sharma
+## Project Structure
+
+express-middleware-project
+│
+├── middleware
+│   └── logger.js
+│
+├── routes
+│   └── userRoutes.js
+│
+├── server.js
+├── package.json
+└── README.md
